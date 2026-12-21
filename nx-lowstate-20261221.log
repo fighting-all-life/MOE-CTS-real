@@ -1,0 +1,120 @@
+wire columns: tick writerSN_low32 source_delta_us userspace_delta_us [five tick deltas centered on repeat] identical_payload crc_changed q_changed_count dq_changed_count tau_est_changed_count
+same=1 tick=3787272 source_us=1797822750249349 delta_us=1992 publisher_changes=0
+changed: motor=0 imu=0 foot=0 remote=0 crc=0
+tick 3787272 -> 3787272
+equal_tick=1 identical=1 backwards=0 gaps=0 nonmonotonic=1 invalid=0
+rows 4969 {('192.168.123.161', '0110745c669e668db038e739', '00000203', '192.168.123.18', 41387)} drops (5372, 0)
+Counter({('192.168.123.161', '0110745c669e668db038e739', '00000203', '192.168.123.18', 41387): 4969})
+duplicate sn 0 conflict 0
+tick Counter({2: 4682, 1: 141, 3: 137, 4: 7, 0: 1}) sn Counter({1: 4968})
+wire 3787272 1884161 1992 1745 [2, 2, 0, 4, 2] True False 0 0 0
+3: eth10: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/ether 4c:bb:47:0e:58:36 brd ff:ff:ff:ff:ff:ff
+    RX: bytes  packets  errors  dropped overrun mcast   
+    239908481  196857   0       0       0       7054    
+    TX: bytes  packets  errors  dropped carrier collsns 
+same=0 tick=3797547 source_us=1797822760523356 delta_us=1925 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3797793 source_us=1797822760769507 delta_us=2127 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3799035 source_us=1797822762011362 delta_us=1477 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3799761 source_us=1797822762737384 delta_us=2043 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3799791 source_us=1797822762767358 delta_us=1888 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3800317 source_us=1797822763293357 delta_us=1936 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3800647 source_us=1797822763623362 delta_us=1876 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3801849 source_us=1797822764825545 delta_us=2123 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3801969 source_us=1797822764945346 delta_us=1945 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3802419 source_us=1797822765395388 delta_us=2020 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3802465 source_us=1797822765441372 delta_us=1993 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3802753 source_us=1797822765729539 delta_us=2168 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3803471 source_us=1797822766447338 delta_us=1999 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=1 tick=3803976 source_us=1797822766953359 delta_us=1954 publisher_changes=0
+changed: motor=0 imu=0 foot=0 remote=0 crc=0
+same=0 tick=3804171 source_us=1797822767147353 delta_us=1927 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3804435 source_us=1797822767411415 delta_us=1961 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3804931 source_us=1797822767907363 delta_us=1858 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3805117 source_us=1797822768093358 delta_us=1984 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3805877 source_us=1797822768853357 delta_us=2007 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3807277 source_us=1797822770253415 delta_us=2091 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+tick 3797547 -> 3797547
+tick 3797793 -> 3797793
+tick 3799035 -> 3799035
+tick 3799761 -> 3799761
+tick 3799791 -> 3799791
+tick 3800317 -> 3800317
+tick 3800647 -> 3800647
+tick 3801849 -> 3801849
+tick 3801969 -> 3801969
+equal_tick=20 identical=1 backwards=0 gaps=0 nonmonotonic=20 invalid=0
+same=0 tick=3807649 source_us=1797822770624420 delta_us=359 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3808737 source_us=1797822771713509 delta_us=2136 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3808839 source_us=1797822771815365 delta_us=2013 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=0 tick=3809743 source_us=1797822772719511 delta_us=2163 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+same=1 tick=3815624 source_us=1797822778601440 delta_us=2081 publisher_changes=0
+changed: motor=0 imu=0 foot=0 remote=0 crc=0
+same=0 tick=3816929 source_us=1797822779905983 delta_us=2565 publisher_changes=0
+changed: motor=1 imu=0 foot=0 remote=0 crc=1
+tick 3807649 -> 3807649
+tick 3808737 -> 3808737
+tick 3808839 -> 3808839
+tick 3809743 -> 3809743
+tick 3815624 -> 3815624
+tick 3816929 -> 3816929
+equal_tick=6 identical=1 backwards=0 gaps=0 nonmonotonic=6 invalid=0
+rows 9953 {('192.168.123.161', '0110745c669e668db038e739', '00000203', '192.168.123.18', 45868), ('192.168.123.161', '0110745c669e668db038e739', '00000203', '192.168.123.18', 41763)} drops (11212, 0)
+Counter({('192.168.123.161', '0110745c669e668db038e739', '00000203', '192.168.123.18', 45868): 5000, ('192.168.123.161', '0110745c669e668db038e739', '00000203', '192.168.123.18', 41763): 4953})
+duplicate sn 0 conflict 0
+tick Counter({2: 6433, 3: 1733, 1: 1731, 0: 26, 4: 24, 5: 3, 19: 1, 8: 1}) sn Counter({1: 9951, 10: 1})
+wire 3797547 1889296 1925 2086 [3, 2, 0, 4, 2] False True 4 0 0
+wire 3797793 1889419 2127 2447 [3, 2, 0, 4, 2] False True 6 0 0
+wire 3799035 1890040 1477 1800 [1, 3, 0, 3, 3] False True 6 0 0
+wire 3799761 1890403 2043 1672 [3, 2, 0, 4, 2] False True 4 0 0
+wire 3799791 1890418 1888 1884 [3, 2, 0, 4, 2] False True 6 0 0
+wire 3800317 1890681 1936 1565 [2, 2, 0, 4, 2] False True 4 0 0
+wire 3800647 1890846 1876 1850 [3, 2, 0, 4, 2] False True 5 0 0
+wire 3801849 1891446 2123 2495 [3, 2, 0, 4, 2] False True 8 0 0
+wire 3801969 1891506 1945 2334 [3, 2, 0, 4, 2] False True 7 0 0
+wire 3802419 1891731 2020 2543 [2, 2, 0, 4, 2] False True 6 0 0
+wire 3802465 1891754 1993 2396 [2, 2, 0, 4, 2] False True 7 0 0
+wire 3802753 1891898 2168 2038 [3, 2, 0, 4, 2] False True 8 0 0
+wire 3803471 1892257 1999 2281 [3, 2, 0, 4, 2] False True 9 0 0
+wire 3803976 1892510 1954 1660 [2, 1, 0, 5, 2] True False 0 0 0
+wire 3804171 1892607 1927 1625 [2, 2, 0, 4, 2] False True 9 0 0
+wire 3804435 1892738 1961 2192 [2, 2, 0, 4, 2] False True 3 0 0
+wire 3804931 1892984 1858 2153 [2, 2, 0, 4, 2] False True 5 0 0
+wire 3805117 1893077 1984 2241 [2, 2, 0, 4, 2] False True 6 0 0
+wire 3805877 1893457 2007 1970 [3, 2, 0, 4, 2] False True 5 0 0
+wire 3807277 1894157 2091 2664 [2, 3, 0, 4, 2] False True 7 0 0
+wire 3807649 1894340 359 272 [3, 3, 0, 2, 2] False True 6 0 0
+wire 3808737 1894885 2136 2479 [2, 2, 0, 4, 1] False True 9 0 0
+wire 3808839 1894936 2013 2703 [3, 2, 0, 4, 2] False True 9 0 0
+wire 3809743 1895388 2163 2493 [2, 2, 0, 4, 2] False True 9 0 0
+wire 3815624 1898329 2081 2655 [2, 1, 0, 5, 2] True False 0 0 0
+wire 3816929 1898981 2565 2221 [2, 2, 0, 4, 2] False True 10 0 0
+3: eth10: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/ether 4c:bb:47:0e:58:36 brd ff:ff:ff:ff:ff:ff
+    RX: bytes  packets  errors  dropped overrun mcast   
+    253567129  208536   0       0       0       7644    
+    TX: bytes  packets  errors  dropped carrier collsns 
+

@@ -1,0 +1,37 @@
+NX eth10, SDK2 b7fec60, ORT CPU 1.18.1. LowState only. No LowCmd or mode change.
+90 s capture at 11:16:46 CST. Offline comparisons at 20 ms, 1 ms joystick updates.
+2026-12-21T11:24:33,883281760+08:00
+77da64e5553141e83ea736a679b04fb34434673b0b525016542cc229dac1c3da  /tmp/go2-tick.Vj3aTR6u/samples
+samples=44953 equal_tick=39 backwards=0 max_repeat_run=1 equal_identical=7 equal_q_changed=32 equal_dq_changed=32 equal_imu_unchanged=39 other_imu_unchanged=0
+max_rx_gap_ms=5.71968 max_tick_change_gap_ms=5.71968 max_imu_change_gap_ms=5.71968
+invalid=0 equal_both_joint_fields_changed=32 only_one_changed=0 equal_same_imu_inputs=39 equal_crc_changed=32
+31K as_received steps=4500 sampled_equal=4 held_previous=0 changed_obs=0 max_delta_obs=0 changed_raw=0 max_delta_raw=0 changed_targets=0 max_delta_target_rad=0
+31K replace_tick_only steps=4500 sampled_equal=4 held_previous=0 changed_obs=0 max_delta_obs=0 changed_raw=0 max_delta_raw=0 changed_targets=0 max_delta_target_rad=0
+31K drop_equal_tick steps=4500 sampled_equal=4 held_previous=4 changed_obs=4477 max_delta_obs=0.0102628 changed_raw=4477 max_delta_raw=0.0102628 changed_targets=4477 max_delta_target_rad=0.00256574
+75K as_received steps=4500 sampled_equal=4 held_previous=0 changed_obs=0 max_delta_obs=0 changed_raw=0 max_delta_raw=0 changed_targets=0 max_delta_target_rad=0
+75K replace_tick_only steps=4500 sampled_equal=4 held_previous=0 changed_obs=0 max_delta_obs=0 changed_raw=0 max_delta_raw=0 changed_targets=0 max_delta_target_rad=0
+75K drop_equal_tick steps=4500 sampled_equal=4 held_previous=4 changed_obs=4477 max_delta_obs=0.0073635 changed_raw=4477 max_delta_raw=0.00396326 changed_targets=4477 max_delta_target_rad=0.000990868
+
+Live read-only, 20 ms per policy step, locked LowState copy, no FSM or command publisher.
+2026-12-21T11:22:51,952808672+08:00
+samples=22627 equal_tick=63 backwards=0 max_repeat_run=1 equal_identical=8 equal_q_changed=55 equal_dq_changed=55 equal_imu_unchanged=63 other_imu_unchanged=0
+max_rx_gap_ms=7.45866 max_tick_change_gap_ms=7.45866 max_imu_change_gap_ms=7.45866
+31K steps=2250 expired_step=0 missing_sample=0 same_tick_across_steps=0 read_on_repeat=3 invalid_inputs_or_targets=0 invalid_in_stream=0 rx_age_ge_20ms=0 max_rx_age_ms=4.27507 max_imu_unchanged_age_ms=4.27507 max_step_ms=1.68656 max_start_late_ms=0.38624
+2026-12-21T11:23:37,312378336+08:00
+samples=22617 equal_tick=12 backwards=0 max_repeat_run=2 equal_identical=7 equal_q_changed=4 equal_dq_changed=5 equal_imu_unchanged=12 other_imu_unchanged=0
+max_rx_gap_ms=5.5343 max_tick_change_gap_ms=6.43792 max_imu_change_gap_ms=6.43792
+75K steps=2250 expired_step=0 missing_sample=0 same_tick_across_steps=0 read_on_repeat=2 invalid_inputs_or_targets=0 invalid_in_stream=0 rx_age_ge_20ms=0 max_rx_age_ms=2.77891 max_imu_unchanged_age_ms=2.81712 max_step_ms=2.00624 max_start_late_ms=0.30272
+
+Final strict observe, 10 s at 11:24:23 CST.
+samples=4997 equal_tick=3 backwards=0 max_repeat_run=1 equal_identical=2 equal_q_changed=1 equal_dq_changed=1 equal_imu_unchanged=3 other_imu_unchanged=0
+max_rx_gap_ms=5.26362 max_tick_change_gap_ms=5.26362 max_imu_change_gap_ms=5.26362
+gaps=0 nonmonotonic=3 invalid=0
+observe_rc=1
+
+SHA256 of diagnostic sources in NX temporary directory
+509098327cccd7224e2a70bd5ada1e87d3c4f4c4fbd736a8eda359ce7f703a07  capture.cpp
+ee53aeb4d3226a3986d2cca280951c78c3164e98d7c068fbcc2116c625abe71b  check.cpp
+5d7de9ceb39c98174b389c07c0893e928998fea549e1e64375bf280cbeddbac0  ab.cpp
+3a978798dc590c7609aeccaef7c1680a71c08566b6f2dc68473d0eebb1f91aa7  shadow.cpp
+2adb073e7ae6e26dd64692c600fdd2700e79e894bd51c65f2d6f1ea1cd22b453  observe.cpp
+6da02c14ad90b3dbd950ec8a5b6da75024bbfe07ce0e2ef6670b375829795c6b  lowstate_stats.hpp
